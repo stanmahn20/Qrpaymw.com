@@ -1,0 +1,15 @@
+{
+  "name": "qrpaymw",
+  "version": "1.0.0",
+  "description": "Restaurant QR table payments for Malawi (guest pay page, restaurant dashboard API, platform admin API, PayChangu).",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "PAYCHANGU_MODE=mock node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "seed": "node --disable-warning=ExperimentalWarning src/seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test --test-concurrency=1 \"test/*.test.js\"",
+    "backup": "node --disable-warning=ExperimentalWarning scripts/backup.js"
+  }
+}
